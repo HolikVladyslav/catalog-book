@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    position: relative;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+main {
+    padding: 20px;
+}
+
+header {
+    background: #263238;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+input, button, select, textarea {
+    font: inherit;
+}
+
+header h1 {
+    margin: 0 0 20px;
+}
+
+nav img {
+    display: block;
+    margin: auto;
+    width: 600px;
+    height: 100px;
+}
+
+
+.search {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+input[type="search"] {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #aaa;
+}
+
+button {
+    padding: 10px 20px;
+    background: #263238;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #455a64;
+}
+
+aside {
+    float: left;
+    width: 180px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    position: sticky;
+    top: 20px;
+}
+
+aside h2::after {
+    content: "";
+    display: block;
+    margin-top: 8px;
+    border-bottom: 2px solid #263238;
+}
+
+aside ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+aside li {
+    margin-bottom: 10px;
+}
+
+#catalog {
+    margin-left: 240px;
+}
+
+#catalog > article {
+    display: inline-block;
+    vertical-align: top;
+    width: 180px;
+    padding: 15px;
+    margin: 10px;
+    background: white;
+    text-align: center;
+    border-radius: 8px;
+    position: relative;
+    transition: transform 0.2s;
+}
+
+#catalog > article:hover {
+    transform: translateY(-4px);
+}
+
+#catalog > article:active {
+    transform: scale(0.97);
+}
+
+article img {
+    width: 150px;
+    height: 220px;
+    object-fit: contain;
+}
+
+article h2 {
+    font-size: 18px;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    background: #263238;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.favorites {
+    width: 80%;
+    margin: 20px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+}
+
+.favorites h2 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background: #263238;
+    color: white;
+}
+
+.favorites ol {
+    padding-left: 25px;
+}
+
+.favorites li {
+    margin-bottom: 10px;
+}
+
+.profile {
+    width: 450px;
+    margin: 20px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+}
+
+.profile h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile label {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.profile input,.profile select,
+.profile textarea {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border: 1px solid #aaa;
+}
+
+.profile textarea {
+    resize: vertical;
+}
+
+.profile button {
+    width: 100%;
+}
+
+.profile p {
+    text-align: center;
+    margin: 20px 0 10px;
+}
+
+.profile a {
+    display: block;
+    padding: 10px;
+    border: 1px solid #263238;
+    color: #263238;
+    text-align: center;
+    text-decoration: none;
+}
+
+.profile a:hover {
+    background: #f4f4f4;
+}

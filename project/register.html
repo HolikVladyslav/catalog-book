@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстрація</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>BookHub</h1>
+        <nav>
+            <img src="image/navigation.svg" usemap="#navigation">
+            <map name="navigation">
+                <area shape="rect" coords="0,0,200,100" href="index.html">
+                <area shape="rect" coords="200,0,400,100" href="favorites.html">
+                <area shape="rect" coords="400,0,600,100" href="profile.html">
+            </map>
+        </nav>
+    </header>
+    <main>
+        <section class="profile">
+            <h2>Реєстрація</h2>
+            <form>
+                <label>
+                    Ім'я
+                    <input type="text">
+                </label>
+                <label>
+                    Електронна пошта
+                    <input type="email">
+                </label>
+                <label>
+                    Пароль
+                    <input type="password">
+                </label>
+                <label>
+                    Підтвердження пароля
+                    <input type="password">
+                </label>
+                <label>
+                    Улюблений жанр
+                    <select>
+                        <option>Фантастика</option>
+                        <option>Фентезі</option>
+                        <option>Детективи</option>
+                        <option>Наука</option>
+                        <option>Історія</option>
+                        <option>Психологія</option>
+                        <option>Класика</option>
+                        <option>Пригоди</option>
+                    </select>
+                </label>
+                <label>
+                    Про себе
+                    <textarea rows="4"></textarea>
+                </label>
+                <button type="button">Зареєструватися</button>
+            </form>
+
+            <p>Вже маєте акаунт?</p>
+            <a href="profile.html">Увійти</a>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 BookHub</p>
+    </footer>
+</body>
+</html>

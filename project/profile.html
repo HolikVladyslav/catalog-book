@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Вхід</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>BookHub</h1>
+        <nav>
+            <img src="image/navigation.svg" usemap="#navigation">
+            <map name="navigation">
+                <area shape="rect" coords="0,0,200,100" href="index.html">
+                <area shape="rect" coords="200,0,400,100" href="favorites.html">
+                <area shape="rect" coords="400,0,600,100" href="profile.html">
+            </map>
+        </nav>
+    </header>
+
+    <main>
+        <section class="profile">
+            <h2>Вхід</h2>
+
+            <form>
+                <label>
+                    Електронна пошта
+                    <input type="email">
+                </label>
+
+                <label>
+                    Пароль
+                    <input type="password">
+                </label>
+
+                <button type="button">Увійти</button>
+            </form>
+
+            <p>Немає акаунта?</p>
+            <a href="register.html">Зареєструватися</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 BookHub</p>
+    </footer>
+</body>
+</html>
