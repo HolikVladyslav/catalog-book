@@ -39,6 +39,9 @@ nav img {
     height: 100px;
 }
 
+nav a {
+    display: none;
+}
 
 .search {
     text-align: center;
@@ -103,12 +106,14 @@ aside li {
     text-align: center;
     border-radius: 8px;
     position: relative;
-    transition: transform 0.2s;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 #catalog > article:hover {
     transform: translateY(-4px);
+    box-shadow: 0 5px 15px #bbb;
 }
+
 
 #catalog > article:active {
     transform: scale(0.97);
@@ -223,4 +228,40 @@ th {
 
 .profile a:hover {
     background: #f4f4f4;
+}
+
+
+@media (max-width: 640px) {
+    nav img {
+        display: none;
+    }
+    nav a {
+        display: inline-block;
+        color: white;
+        padding: 10px;
+        text-decoration: none;
+    }
+    aside {
+        float: none;
+        position: static;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    #catalog {
+        margin-left: 0;
+        text-align: center;
+    }
+    .profile {
+        width: 100%;
+        max-width: 450px;
+    }
+    .favorites {
+        width: 100%;
+        overflow-x: auto;
+    }
+    input[type="search"] {
+        width: 100%;
+        max-width: 300px;
+        margin-bottom: 10px;
+    }
 }
