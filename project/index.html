@@ -25,10 +25,14 @@
     <main>
         <section class="search">
             <h2>Каталог книг</h2>
-            <form>
-                <input type="search" placeholder="Пошук книг">
-                <button>Знайти</button>
-            </form>
+            <input type="search" placeholder="Пошук книг">
+            <div class="sort">
+                <select id="sortType">
+                    <option value="title">За назвою</option>
+                    <option value="author">За автором</option>
+                </select>
+                <button id="sortButton">Сортувати</button>
+        </div>
         </section>
 
         <aside>
@@ -43,41 +47,77 @@
                 <li>Психологія</li>
                 <li>Класика</li>
                 <li>Пригоди</li>
+                <li>Жахи</li>
             </ul>
         </aside>
 
         <section id="catalog">
-            <article>
+            <article data-g="Фантастика класика">
                 <img src="image/1984.jpg">
                 <h2>1984</h2>
                 <p>Джордж Орвелл</p>
             </article>
 
-            <article>
+            <article data-g="Фантастика пригоди класика">
                 <img src="image/dune.jpeg">
                 <h2>Дюна</h2>
                 <p>Френк Герберт</p>
             </article>
-            <article>
+            <article data-g="Фентезі пригоди класика">
                 <img src="image/hobbit.jpeg">
                 <h2>Гобіт</h2>
                 <p>Джон Толкін</p>
             </article>
-            <article>
+            <article data-g="Фантастика класика">
                 <img src="image/solaris.jpeg">
                 <h2>Соляріс</h2>
                 <p>Станіслав Лем</p>
             </article>
 
-            <article>
+            <article data-g="Детективи класика">
                 <img src="image/sherlock.jpeg">
                 <h2>Шерлок Холмс</h2>
                 <p>Артур Конан Дойл</p>
+            </article>
+
+            <article data-g="Наука">
+                <img src="image/hawking.jpg">
+                <h2>Короткі відповіді на великі питання</h2>
+                <p>Стівен Гокінг</p>
+            </article>
+
+            <article data-g="Психологія наука">
+                <img src="image/thinking.jpg">
+                <h2>Мислення швидке й повільне</h2>
+                <p>Деніел Канеман</p>
+            </article>
+            <article data-g="Пригоди класика">
+                <img src="image/montecristo.jpeg">
+                <h2>Граф Монте-Крісто</h2>
+                <p>Александр Дюма</p>
+            </article>
+
+            <article data-g="Класика">
+                <img src="image/dorian.jpeg">
+                <h2>Портрет Доріана Грея</h2>
+                <p>Оскар Вайлд</p>
+            </article>
+
+            <article data-g="Жахи Класика">
+                <img src="image/shining.jpeg">
+                <h2>Сяйво</h2>
+                <p>Стівен Кінг</p>
+            </article>
+            <article data-g="Історія">
+                <img src="image/cossack.jpg">
+                <h2>Козацький міф</h2>
+                <p>Сергій Плохій</p>
             </article>
         </section>
     </main>
     <footer>
         <p>© 2026 BookHub</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>

@@ -90,7 +90,13 @@ aside ul {
 
 aside li {
     margin-bottom: 10px;
+    cursor: pointer;
 }
+
+aside li:hover {
+   color: #00897b;
+}
+
 
 #catalog {
     margin-left: 240px;
@@ -230,6 +236,19 @@ th {
     background: #f4f4f4;
 }
 
+#emailError, #passwordError, #confirmPasswordError {
+    color: red;
+    font-size: 14px;
+}
+
+.sort {
+    margin-top: 15px;
+}
+
+.sort select {
+    padding: 9px;
+    border: 1px solid #aaa;
+}
 
 @media (max-width: 640px) {
     nav img {

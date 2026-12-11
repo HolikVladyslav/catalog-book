@@ -31,15 +31,18 @@
                 </label>
                 <label>
                     Електронна пошта
-                    <input type="email">
+                    <input type="email" required>
+                    <span id="emailError"></span>
                 </label>
                 <label>
                     Пароль
-                    <input type="password">
+                    <input type="password" id="password">
+                    <span id="passwordError"></span>
                 </label>
                 <label>
                     Підтвердження пароля
-                    <input type="password">
+                    <input type="password" id="confirmPassword">
+                    <span id="confirmPasswordError"></span>
                 </label>
                 <label>
                     Улюблений жанр
@@ -68,5 +71,6 @@
     <footer>
         <p>© 2026 BookHub</p>
     </footer>
+    <script src="validation.js"></script>
 </body>
 </html>

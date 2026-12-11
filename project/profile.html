@@ -29,13 +29,14 @@
             <form>
                 <label>
                     Електронна пошта
-                    <input type="email">
+                    <input type="email" required>
+                    <span id="emailError"></span>
                 </label>
-
                 <label>
                     Пароль
-                    <input type="password">
-                </label>
+                    <input type="password" id="password">
+                    <span id="passwordError"></span>
+                </label>    
 
                 <button type="button">Увійти</button>
             </form>
@@ -48,5 +49,6 @@
     <footer>
         <p>© 2026 BookHub</p>
     </footer>
+    <script src="validation.js"></script>
 </body>
 </html>
