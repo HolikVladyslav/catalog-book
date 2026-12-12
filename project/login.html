@@ -1,0 +1,21 @@
+      <!-- LOGIN_ERROR -->
+      <form action="/login" method="POST">
+         <label>
+            Електронна пошта
+            <input type="email" name="email" required>
+            <span id="emailError"></span>
+         </label>
+
+         <label>
+            Пароль
+            <input type="password" id="password" name="password" required>
+            <span id="passwordError"></span>
+         </label>
+
+         <button type="submit">Увійти</button>
+      </form>
+
+      <p>Немає акаунта?</p>
+      <a href="register.html">Зареєструватися</a>
+
+      <script src="validation.js"></script>

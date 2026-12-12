@@ -24,44 +24,45 @@
     <main>
         <section class="profile">
             <h2>Реєстрація</h2>
-            <form>
-                <label>
-                    Ім'я
-                    <input type="text">
+            <!-- REGISTER_ERROR -->
+            <form action="/register" method="POST">
+                    <label>
+                        Ім'я
+                        <input type="text" name="name" required>
+                    </label>
+                    <label>
+                        Електронна пошта
+                        <input type="email" name="email" required>
+                        <span id="emailError"></span>
+                    </label>
+                    <label>
+                        Пароль
+                        <input type="password" id="password" name="password" required>
+                        <span id="passwordError"></span>
+                    </label>
+                    <label>
+                        Підтвердження пароля
+                        <input type="password" id="confirmPassword" name="confirmPassword" required>
+                        <span id="confirmPasswordError"></span>
+                    </label>
+                    <label>
+                        Улюблений жанр
+                        <select name="genre">
+                            <option>Фантастика</option>
+                            <option>Фентезі</option>
+                            <option>Детективи</option>
+                            <option>Наука</option>
+                            <option>Історія</option>
+                            <option>Психологія</option>
+                            <option>Класика</option>
+                            <option>Пригоди</option>
+                        </select>
+                    </label>
+                 <label>
+                        Про себе
+                    <textarea name="about" rows="4"></textarea>
                 </label>
-                <label>
-                    Електронна пошта
-                    <input type="email" required>
-                    <span id="emailError"></span>
-                </label>
-                <label>
-                    Пароль
-                    <input type="password" id="password">
-                    <span id="passwordError"></span>
-                </label>
-                <label>
-                    Підтвердження пароля
-                    <input type="password" id="confirmPassword">
-                    <span id="confirmPasswordError"></span>
-                </label>
-                <label>
-                    Улюблений жанр
-                    <select>
-                        <option>Фантастика</option>
-                        <option>Фентезі</option>
-                        <option>Детективи</option>
-                        <option>Наука</option>
-                        <option>Історія</option>
-                        <option>Психологія</option>
-                        <option>Класика</option>
-                        <option>Пригоди</option>
-                    </select>
-                </label>
-                <label>
-                    Про себе
-                    <textarea rows="4"></textarea>
-                </label>
-                <button type="button">Зареєструватися</button>
+                <button type="submit">Зареєструватися</button>
             </form>
 
             <p>Вже маєте акаунт?</p>
