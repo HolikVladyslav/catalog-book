@@ -54,3 +54,4 @@ for (const category of categories) {
 }
 
 sortButton.addEventListener("click", sortBooks);
+

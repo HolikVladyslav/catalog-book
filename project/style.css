@@ -15,6 +15,7 @@ body {
 
 main {
     padding: 20px;
+    display: flow-root;
 }
 
 header {
@@ -100,6 +101,7 @@ aside li:hover {
 
 #catalog {
     margin-left: 240px;
+    margin-right: 270px;
 }
 
 #catalog > article {
@@ -250,6 +252,24 @@ th {
     border: 1px solid #aaa;
 }
 
+#weatherRoot {
+    float: right;
+    width: 240px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+.weatherDay {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.weatherDay h3 {
+    margin-bottom: 5px;
+}
+
 @media (max-width: 640px) {
     nav img {
         display: none;
@@ -283,4 +303,17 @@ th {
         max-width: 300px;
         margin-bottom: 10px;
     }
+}
+
+@media (max-width: 1000px) {
+    #weatherRoot {
+        float: none;
+        clear: both;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    #catalog {
+        margin-right: 0;
+    }
+
 }
