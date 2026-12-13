@@ -68,12 +68,16 @@ var Weather = function (_React$Component) {
         _this.changeCity = _this.changeCity.bind(_this);
         return _this;
     }
+    //завантаження погоди при відкритті сторінки
+
 
     _createClass(Weather, [{
         key: "componentDidMount",
         value: function componentDidMount() {
             this.loadWeather(cities[this.state.city]);
         }
+        //вибір міста 
+
     }, {
         key: "changeCity",
         value: function changeCity(event) {
@@ -86,6 +90,8 @@ var Weather = function (_React$Component) {
                 this.loadWeather(cities[city]);
             }
         }
+        //отримання прогнозу через API
+
     }, {
         key: "loadWeather",
         value: function loadWeather(coordinates) {
@@ -98,6 +104,7 @@ var Weather = function (_React$Component) {
             this.setState({
                 isLoading: true,
                 error: "",
+
                 weather: null
             });
 
@@ -116,6 +123,8 @@ var Weather = function (_React$Component) {
                 _this2.setState({ isLoading: false });
             });
         }
+        //інтерфейс
+
     }, {
         key: "render",
         value: function render() {
@@ -193,6 +202,8 @@ var Weather = function (_React$Component) {
                 days
             );
         }
+        //визначення координат користувача за допомогою API
+
     }, {
         key: "getLocation",
         value: function getLocation() {
@@ -203,7 +214,6 @@ var Weather = function (_React$Component) {
                 error: "",
                 weather: null
             });
-
             navigator.geolocation.getCurrentPosition(function (position) {
                 _this3.loadWeather(position.coords);
             }, function () {

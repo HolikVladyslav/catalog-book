@@ -4,31 +4,18 @@ const fs = require("fs");
 const crypto = require("crypto");
 const app = express();
 const port = 2005;
-const usersFile = path.join(__dirname, "data", "users.json");
 const session = require("express-session");
 const React = require("react");
 const ReactDOMServer = require("react-dom/server");
 const https = require("https");
+const { readUsers, saveUsers } = require("./users");
+const { searchBooks } = require("./api/search");
+const { getFavorites, addFavorite, deleteFavorite } = require("./api/favorites");
 const options = {
     key: fs.readFileSync(path.join(__dirname, "key.pem")),
     cert: fs.readFileSync(path.join(__dirname, "cert.pem"))
 };
-
-
-//читання користувачів
-function readUsers() {
-    if (!fs.existsSync(usersFile)) {
-        return [];
-    }
-    const data = fs.readFileSync(usersFile, "utf8");
-    return JSON.parse(data);
-}
-
-//збереження користувачів
-function saveUsers(users) {
-    fs.mkdirSync(path.dirname(usersFile), { recursive: true });
-    fs.writeFileSync(usersFile, JSON.stringify(users, null, 4));
-}
+const { getBooks } = require("./api/books");
 
 //реєстрація користувачів
 function registerUser(request, response) {
@@ -72,7 +59,8 @@ function registerUser(request, response) {
         passwordHash: passwordHash,
         salt: salt,
         genre: genre,
-        about: about
+        about: about,
+        favorites: []
     });
     saveUsers(users);
     response.redirect("/profile.html");
@@ -207,6 +195,11 @@ app.post("/login", loginUser);
 app.get("/profile.html", showProfile);
 app.post("/logout", logoutUser);
 app.get("/register.html", showRegister);
+app.get("/api/books", getBooks);
+app.get("/api/search", searchBooks);
+app.get("/api/favorites", getFavorites);
+app.post("/api/favorites", addFavorite);
+app.delete("/api/favorites/:id", deleteFavorite);
 app.use(express.static(path.join(__dirname, "public")));
 
 

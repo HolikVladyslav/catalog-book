@@ -177,14 +177,6 @@ th {
     color: white;
 }
 
-.favorites ol {
-    padding-left: 25px;
-}
-
-.favorites li {
-    margin-bottom: 10px;
-}
-
 .profile {
     width: 450px;
     margin: 20px auto;
@@ -274,6 +266,54 @@ th {
     color: #c62828;
     font-size: 14px;
     margin-bottom: 15px;
+}
+#favoritesStatus {
+    text-align: center;
+}
+
+#favoritesMessage:not(:empty) {
+    color: #555;
+    font-size: 18px;
+    margin: 25px 0;
+}
+
+#favoritesLink {
+    display: inline-block;
+    background: #263238;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+#favoritesLink:hover {
+    background: #455a64;
+}
+
+#favoritesTable[hidden],
+#favoritesLink[hidden] {
+    display: none;
+}
+
+.delete-button {
+    background: transparent;
+    color: #c62828;
+    border: 1px solid #c62828;
+    border-radius: 4px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background: #c62828;
+    color: white;
+}
+
+aside a {
+    color: inherit;
+    text-decoration: none;
+    display: block;
 }
 
 @media (max-width: 640px) {

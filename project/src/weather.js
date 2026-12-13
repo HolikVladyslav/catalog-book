@@ -80,7 +80,7 @@ class Weather extends React.Component {
             })
             .catch(() => {
                 this.setState({
-                    error: "Не вдалося завантажити прогноз погоди",
+                    error: "Не вдалося завантажити прогноз. Спробуйте пізніше.",
                 });
             })
             .finally(() => {

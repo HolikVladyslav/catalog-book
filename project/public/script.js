@@ -1,6 +1,4 @@
 const input = document.querySelector(".search input");
-const books = document.querySelectorAll("#catalog article");
-const categories = document.querySelectorAll("aside li");
 const catalog = document.querySelector("#catalog");
 const sortType = document.querySelector("#sortType");
 const sortButton = document.querySelector("#sortButton");
@@ -8,15 +6,14 @@ const sortButton = document.querySelector("#sortButton");
 let currentCategory = "усі книги";
 // Функція відображення книг
 function showBooks() {
-    const query = input.value.toLowerCase().trim();
+    const books = document.querySelectorAll("#catalog article");
 
     for (const book of books) {
-        const title = book.querySelector("h2").textContent.toLowerCase();
         const category = book.dataset.g.toLowerCase().split(" ");
 
-        const titleMatch = title.includes(query);
-        const categoryMatch = currentCategory === "усі книги" || category.includes(currentCategory);
-        if (titleMatch && categoryMatch) {
+        const categoryMatch = currentCategory === "усі книги" ||
+            category.includes(currentCategory);
+        if (categoryMatch) {
             book.style.display = "";
         } else {
             book.style.display = "none";
@@ -24,14 +21,16 @@ function showBooks() {
     }
 }
 
-//Функція фільтрації книг 
-function filterBooks(event) {
-    currentCategory = event.currentTarget.textContent.toLowerCase().trim();
+
+
+function setCategory(category) {
+    currentCategory = category.toLowerCase();
     showBooks();
 }
 
 //Функція сортування
 function sortBooks() {
+    const books = document.querySelectorAll("#catalog article");
     const sortedBooks = Array.from(books);
     let selector = "h2";
     if (sortType.value === "author") {
@@ -48,10 +47,9 @@ function sortBooks() {
 }
 
 
-input.addEventListener("input", showBooks);
-for (const category of categories) {
-    category.addEventListener("click", filterBooks);
-}
+input.addEventListener("input", function() {
+    loadBooks(input.value.trim());
+});
 
 sortButton.addEventListener("click", sortBooks);
 
